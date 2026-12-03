@@ -13,7 +13,7 @@
 |---|---|---|
 | **[Cook with Oana](https://github.com/oanasasa/meal-prep-app)** | Native iOS app that turns a trainer's macro plan into a daily cooking routine: a substitution solver (weighted least squares), a weekly shopping list, and a fridge tracker. Built for myself and used daily. | Swift · SwiftUI · SwiftData · 105 unit tests |
 | **[Conquistador](https://github.com/oanasasa/conquistador-pygame)** | LAN multiplayer trivia-conquest game: host or join rooms, bots, a real map built from Natural Earth data, and live questions from Open Trivia DB. | Python · pygame-ce · sockets · pytest |
-| **[File Explorer](https://github.com/oanasasa/file-explorer-app)** | Full-stack file browser with a Node API and a React client, runnable with Docker. | Node · TypeScript · React · Vite · Tailwind · Docker |
+| **[File Explorer](https://github.com/oanasasa/file-explorer-app)** | Full-stack file browser: an Express API over the filesystem and a React client, both unit-tested. | Node · TypeScript · React · Vite · Tailwind · Vitest |
 | **[Snapgram](https://github.com/oanasasa/snapgram)** · [live demo](https://snapgram-ruddy-ten.vercel.app) | Social media web app, deployed on Vercel. | React · TypeScript · Appwrite · React Query · shadcn/ui |
 
 ---
@@ -42,7 +42,6 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ---
